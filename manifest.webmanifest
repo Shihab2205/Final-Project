@@ -1,0 +1,19 @@
+{
+  "name": "Bangladesh TravelAI",
+  "short_name": "TravelAI BD",
+  "description": "Explore Bangladesh destinations, heritage, food, transport and trip planning.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f8f4",
+  "theme_color": "#0b5d38",
+  "icons": [
+    {
+      "src": "travelai-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
